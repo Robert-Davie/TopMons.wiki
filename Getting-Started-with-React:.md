@@ -55,27 +55,34 @@ Within your chosen "Root" folder, you will have:
 
 
 ## **Terminal commands:**
-Do not forget to check if your terminal is inside your topmons-prototype folder. If you need to navigate use:
+Do not forget to **check if your terminal is inside your topmons-prototype folder**. If you need to navigate use:
+
 `cd topmons-prototype`
 
 ### **Node.js**
 
-To create your own brand new react app. This will take a few minutes to download and structure all the files:
+**To create your own brand new react app**. This will take a few minutes to download and structure all the files:
+
 `npx create-react-app your_app_name`
 
-To run your local development server from your code:
+**To run your local development server** from your code:
+
 `npm start`
 
-To stop your local development server, click in the terminal and press [CTRL + C]
+**To stop your local development server**, click in the terminal and press [CTRL + C]
 
 **You do not need to do the following until we have concrete deployment plans:**
+
 To install a GitHub Pages package, the package.json in the root folder needs to be updated with a homepage attribute. Then run:
+
 `npm install gh-pages --save-dev`
 
 To build your production ready component fully optimised:
+
 `npm build`
 
 To build and deploy your production ready component (not always fully optimised), e.g. to GitHub Pages:
+
 `npm run deploy`
 
 ### **Git**
@@ -84,31 +91,39 @@ To cut your connection to any current repository (repo):
 `git remote remove origin`
 
 To remotely connect to this specific repo (and by default you will be on the main branch):
+
 `git remote add origin https://github.com/Robert-Davie/TopMons.git`
 
 To check what repo you are connected to (should return a push and fetch):
+
 `git remote -v`
 
 To change the branch you are on:
+
 `git checkout your_branch_name`
 
 To create a new branch entirely:
+
 `git checkout -b your_new_branch_name`
 
 To check what branch you're on:
+
 `git branch`
 
-To push your modified code into git, you need to "Stage", "Commit" and "Push":
-To add/stage everything in topmons-prototype to your currently connected branch:
+To push your modified code into git, you need to "Stage", "Commit" and "Push". To add/stage everything in topmons-prototype to your currently connected branch:
+
 `git add .`
 
 To add/stage a specific folder (e.g. src) in topmons-prototype to your current connected branch:
+
 `git add src`
 
 To commit:
+
 `git commit -m "Useful comment or message here."`
 
 To push:
+
 `git push`
 
 To push to a different branch than you're connected to:
