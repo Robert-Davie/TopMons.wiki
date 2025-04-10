@@ -23,7 +23,7 @@ React is an open-source library, meaning it's free to use and has a large commun
 
 VSCode is the most widely used IDE for React.
 
-## ** Node.js**
+**Node.js**
 
 To run this on your machine, you need to download node.js for your OS: [here](https://nodejs.org/en/download)
 Node.js is a runtime environment for executing JavaScript. It provides a platform where JavaScript code can be executed outside of a web browser, enabling server-side scripting and other applications.
