@@ -1,4 +1,4 @@
-## **React Info**
+# **React Info**
 **What it is:**
 React is a library, not a framework, meaning it provides tools and functions for building UIs, but developers have flexibility in how they structure their applications.
 
@@ -23,7 +23,7 @@ React is an open-source library, meaning it's free to use and has a large commun
 
 VSCode is the most widely used IDE for React.
 
-**Node.js**
+## **Node.js**
 
 To run this on your machine, you need to download node.js for your OS: [here](https://nodejs.org/en/download)
 Node.js is a runtime environment for executing JavaScript. It provides a platform where JavaScript code can be executed outside of a web browser, enabling server-side scripting and other applications.
@@ -31,7 +31,7 @@ In most front-end dev projects, you will probably end up needing to use this (I 
 
 That's it!. You can create your own react app to play with, or you can pull the prototype from here and play with it (best to do so on your own branch).
 
-## **Understanding the folder structure:**
+# **Understanding the folder structure:**
 Using topmons-prototype as an example.
 ![image](https://github.com/user-attachments/assets/eabe69d3-324a-469c-a105-b3e919f7d41b)
 
@@ -54,12 +54,12 @@ Within your chosen "Root" folder, you will have:
 * package.json contains all scripts you will run and the homepage for the GitHub Pages link to deploy to.
 
 
-## **Terminal commands:**
+# **Terminal commands:**
 Do not forget to **check if your terminal is inside your topmons-prototype folder**. If you need to navigate use:
 
 `cd topmons-prototype`
 
-### **Node.js**
+## **Node.js**
 
 **To create your own brand new react app**. This will take a few minutes to download and structure all the files:
 
@@ -85,7 +85,7 @@ To build and deploy your production ready component (not always fully optimised)
 
 `npm run deploy`
 
-### **Git**
+## **Git**
 
 To cut your connection to any current repository (repo):
 `git remote remove origin`
