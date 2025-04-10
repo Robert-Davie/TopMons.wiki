@@ -32,7 +32,7 @@ In most front-end dev projects, you will probably end up needing to use this (I 
 That's it!. You can create your own react app to play with, or you can pull the prototype from here and play with it (best to do so on your own branch).
 
 # **Understanding the folder structure:**
-Using topmons-prototype as an example.
+Using topmons-prototype as an example. Most of these files we will ignore.
 ![image](https://github.com/user-attachments/assets/eabe69d3-324a-469c-a105-b3e919f7d41b)
 
 Within your chosen "Root" folder, you will have:
