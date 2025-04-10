@@ -57,7 +57,8 @@ Within your chosen "Root" folder, you will have:
 Do not forget to check if your terminal is inside your topmons-prototype folder. If you need to navigate use:
 `cd topmons-prototype`
 
-**Node.js**
+### **Node.js**
+
 To create your own brand new react app. This will take a few minutes to download and structure all the files:
 `npx create-react-app your_app_name`
 
@@ -76,7 +77,8 @@ To build your production ready component fully optimised:
 To build and deploy your production ready component (not always fully optimised), e.g. to GitHub Pages:
 `npm run deploy`
 
-**Git**
+### **Git**
+
 To cut your connection to any current repository (repo):
 `git remote remove origin`
 
