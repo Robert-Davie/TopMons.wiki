@@ -35,13 +35,21 @@ Using topmons-prototype as an example.
 ![image](https://github.com/user-attachments/assets/eabe69d3-324a-469c-a105-b3e919f7d41b)
 
 Within your chosen "Root" folder, you will have:
+
 -> node_modules which contains all the react-specific stuff.
+
 -> topmons-prototype
+
     -> Build folder - contains the production ready build for using in a component or website.
+
     -> Public folder - contains static assets that are not processed or bundled during build, they are just copied directly (Should contain index.html or file references directly by URL.)
+
     -> src folder - contains everything React compiles and runs. It's bundled, processed and optimised during build (Should contain App.css and App.js and other files such as .js, .jsx, .ts, .tsx).
+
         -> components folder - best practice for storing individual react components with unique functionality.
+
         -> images folder - this is documented to go inside the public folder, but it did not build and putting it inside src worked.
+
 -> package.json - contains all scripts you will run and the homepage for the GitHub Pages link to deploy to.
 
 
