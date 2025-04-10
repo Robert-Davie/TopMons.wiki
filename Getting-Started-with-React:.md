@@ -56,7 +56,7 @@ Within your chosen "Root" folder (mine is called React), you will have:
 
 
 # **Terminal commands:**
-This is mainly for Windows. As we discover different OS nuances, we will add them here.
+This is mainly for Windows. As we discover different OS nuances, we will add them.
 
 Do not forget to **check if your terminal is inside your topmons-prototype folder**. If you need to navigate use:
 
