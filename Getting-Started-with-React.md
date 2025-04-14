@@ -33,6 +33,10 @@ In most front-end dev projects, you will probably end up needing to use this (I 
 
 That's it!. You can create your own react app to play with, or you can pull the prototype from here and play with it (best to do so on your own branch).
 
+If you do not have a node_modules folder when you pull from the repository, please use `npm install`. This will allow you to run `npm start`.
+
+Use `Ctrl + c` to stop your local development server.
+
 # **Understanding the folder structure:**
 Using topmons-prototype as an example. Most of these files we will ignore.
 
@@ -65,6 +69,10 @@ Do not forget to **check if your terminal is inside your topmons-prototype folde
 `cd topmons-prototype`
 
 ## **Node.js**
+
+**To ensure you have node_modules and all dependencies installed:**
+
+`npm install`
 
 **To create your own brand new react app**. This will take a few minutes to download and structure all the files:
 
